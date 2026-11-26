@@ -1,0 +1,20 @@
+# Render.com one-click deploy (paid "Starter" plan needed for the persistent disk; SQLite needs it)
+services:
+  - type: web
+    name: dream-computer-institute
+    runtime: node
+    plan: starter
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: institute-data
+      mountPath: /var/data
+      sizeGB: 1

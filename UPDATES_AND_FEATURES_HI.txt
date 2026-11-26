@@ -1,0 +1,16 @@
+DREAM COMPUTER INSTITUTE — QUALITY UPDATE
+
+Is build mein:
+1. adminOrStudent middleware ko routes se pehle declare kiya gaya hai; isse startup ka ReferenceError fix hota hai.
+2. Registration Form PDF, Receipt PDF aur Certificate PDF ke login-protected routes available hain.
+3. Course PDF aur shared/individual certificate PDF upload par PDF signature validation hoti hai.
+4. Admin Notifications page mein refresh, send progress, clear error feedback aur recipient account count hai.
+5. Student Portal mein notifications refresh button aur browser-alert permission control hai.
+6. start.bat missing/incomplete Express install ko detect karke packages repair karta hai.
+
+IMPORTANT:
+- Notifications Student Portal ke inbox mein deliver hoti hain. Browser alert tabhi aayega jab student portal khula ho, student ne browser alerts allow kiye hon, aur browser notification support karta ho.
+- SMS / WhatsApp delivery ke liye approved provider account, API credentials aur message-template configuration alag se chahiye; is ZIP mein SMS/WhatsApp gateway configured nahi hai.
+- Pehli baar start karne ke liye internet connection zaroori hai, taaki npm packages install ho saken.
+- Node.js 20+ chahiye; Windows par Node.js 22 LTS recommended hai.
+- Is environment mein npm dependencies download timeout hui, isliye full live browser/database integration test yahan complete nahi ho saka. JavaScript syntax checks successful hain.

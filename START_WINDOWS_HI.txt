@@ -1,0 +1,10 @@
+WINDOWS START GUIDE
+
+1. Install Node.js 22 LTS from https://nodejs.org/ (LTS version).
+2. Restart Windows after installation.
+3. Extract this ZIP completely. Do not run start.bat from inside the ZIP preview.
+4. Open the folder dream_computer_institute_full_system.
+5. Double-click start.bat. On first run, internet is required while npm installs packages.
+6. Keep the black Command Prompt window open. Visit http://localhost:3000/admin
+
+If it does not start, take a screenshot of the entire black window including the error and share it.
